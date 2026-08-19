@@ -22,5 +22,5 @@ I'm also Collaborative and Problem Solving.
 
 ## Connect with Me
 - LinkedIn: 🌐 https://www.linkedin.com/in/lesego-ramatsui/
-- Personal Website/Blog: 🌐 www.ramatsui.co.za
+- Personal Website/Blog: 🌐 www.moabi7.com
 - Email: lesego@ramatsui.co.za
