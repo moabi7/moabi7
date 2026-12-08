@@ -1,26 +1,23 @@
 # Hi there! 👋 I'm Moabi (Lesego Ramatsui)
 
-## About Me
-I'm a software developer with a strong background in problem-solving, with experience in both private and public sectors. Throughout my career, I've tackled a variety of projects, demonstrating proficiency in multiple programming languages.
+## 👨‍💻 About Me
+I'm a **Full-Stack Software Developer** with **4+ years of industry experience** and a strong focus on **C# (.NET)** alongside **TypeScript** for web, mobile, and cloud development. Based in Johannesburg, South Africa 🇿🇦, I enjoy building reliable backend APIs, cross-platform mobile apps, and scalable SaaS platforms.
 
-## Experience
-- **Junior Software Developer** at MyDough
-  - Focused on platform development
-  - Showcasing adaptability and effective collaboration
+## 💼 Experience & Community Projects
+- 🚀 **Full-Stack Software Developer** — **MyDough / Lemi Technologies** *(2023 – Present)*
+  - Building web and mobile platforms across **Deskflo**, **Lemi Connect**, and **MyDough** using C# / .NET, SQL Server, Angular, React Native / Expo, and Microsoft Azure.
+- 📡 **Junior Software Developer** — **Polar Monitoring** *(2022 – 2023)*
+  - Integrated IIoT field hardware into the Polar Monitoring Portal with bi-directional telemetry and remote device control.
+- 🌍 **Voluntary Community Development** — **CivicCentral** & **LetUsHost** *(2024 – Present)*
+  - Building civic reporting apps (Next.js, React Native / Expo, .NET Web API, PostgreSQL / PostGIS) and web platforms for South African SMEs.
 
-## Skills
-- Programming Languages:
-  - 💻 JavaScript
-  - 🚀 TypeScript
-  - 🔧 Visual Basic
-  - 🌐 C#
-  - 🖥️ C++
-  - 🔍 PL/SQL
-  - 🛠️ PHP
+## 🛠️ Core Stack
+- ⚙️ **Backend & APIs:** C#, .NET Web API, Entity Framework, Node.js, NestJS
+- 📱 **Frontend & Mobile:** TypeScript, Angular, Next.js, Tailwind CSS, React Native, Expo
+- ☁️ **Databases & Cloud:** SQL Server, PostgreSQL / PostGIS, Microsoft Azure, AWS (Cloud Practitioner), Vercel
 
-I'm also Collaborative and Problem Solving.
-
-## Connect with Me
-- LinkedIn: 🌐 https://www.linkedin.com/in/lesego-ramatsui/
-- Personal Website/Blog: 🌐 www.moabi7.com
-- Email: lesego@ramatsui.co.za
+## 🤝 Connect with Me
+- 🌐 **Portfolio:** https://www.moabi7.com
+- 📄 **Download CV:** https://www.moabi7.com/?cv=download
+- 💼 **LinkedIn:** https://www.linkedin.com/in/lesego-ramatsui/
+- 📧 **Email:** ramatsuilm@outlook.com
