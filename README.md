@@ -1,7 +1,7 @@
 # Hi there! 👋 I'm Moabi (Lesego Ramatsui)
 
 ## 👨‍💻 About Me
-I'm a **Full-Stack Software Developer** with **4+ years of industry experience** and a strong focus on **C# (.NET)** alongside **TypeScript** for web, mobile, and cloud development. Based in Johannesburg, South Africa 🇿🇦, I enjoy building reliable backend APIs, cross-platform mobile apps, and scalable SaaS platforms.
+I'm a **Full-Stack Software Developer** with a strong focus on **C# (.NET)** alongside **TypeScript** for web, mobile, and cloud development. Based in Johannesburg, South Africa 🇿🇦, I enjoy building reliable backend APIs, cross-platform mobile apps, and scalable SaaS platforms.
 
 ## 💼 Experience & Community Projects
 - 🚀 **Full-Stack Software Developer** — **MyDough / Lemi Technologies** *(2023 – Present)*
